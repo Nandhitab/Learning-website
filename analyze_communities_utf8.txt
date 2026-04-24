@@ -1,0 +1,7 @@
+﻿Analyzing communities...                                        
+
+  error - Target of URI doesn't exist: '../../auth/services/auth_service.dart' - lib\features\communities\communities_screen.dart:6:8 - uri_does_not_exist
+  error - Undefined class 'AuthService' - lib\features\communities\communities_screen.dart:17:9 - undefined_class
+  error - The method 'AuthService' isn't defined for the type '_CommunitiesScreenState' - lib\features\communities\communities_screen.dart:17:36 - undefined_method
+   info - Unnecessary use of multiple underscores - lib\features\communities\communities_screen.dart:150:35 - unnecessary_underscores
+
